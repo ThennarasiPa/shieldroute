@@ -1,0 +1,18 @@
+- check: DB-ROOT
+  from: web:user
+  to: db:root
+  difficulty: 3
+  effort: 1
+  why: A failed database root-login control may permit privilege escalation from the web tier.
+- check: CRON-WRITE
+  from: db:user
+  to: db:root
+  difficulty: 2
+  effort: 2
+  why: A writable privileged scheduled task may permit user-to-root escalation.
+- check: ADMIN-DEF
+  from: internet:user
+  to: web:user
+  difficulty: 2
+  effort: 3
+  why: Weak administrative access controls may expose an initial web-user foothold.

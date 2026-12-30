@@ -1,0 +1,5 @@
+[
+  {"check":"DB-ROOT","host":"db","status":"fail"},
+  {"check":"CRON-WRITE","host":"db","status":"fail"},
+  {"check":"ADMIN-DEF","host":"web","status":"fail"}
+]

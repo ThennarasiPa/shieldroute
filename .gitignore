@@ -1,0 +1,1 @@
+target/\n*.class\n.idea/\n.vscode/\n*.log\n.env\nreport.json\n

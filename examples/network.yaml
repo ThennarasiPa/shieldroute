@@ -1,0 +1,5 @@
+﻿attacker: internet:user
+targets: [db:root]
+reach:
+  - [internet:user, web:user]
+  - [web:user, db:user]
